@@ -1,0 +1,15 @@
+{
+  "version": "1.0.11",
+  "notes": "大肥鱼首个 macOS 通用测试版。",
+  "pub_date": "2026-12-02T16:16:02.216943+00:00",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczJTUWplQUc0TVB3ZHViZFVHRVA0d2U4d2xra2dWVlpXVFN3dnlBN1FWZkVBbXhpK1ltOFJvQTZMcnFVdUpNY1c0aFVmUEwzRU5vQ3drT1F5VitDZlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4MTYxCWZpbGU6RGFGZWlZdV8xLjAuMTFfbWFjT1NfVW5pdmVyc2FsLmFwcC50YXIuZ3oKU094cVFHVXVwbFdaKzhRTlpHdzZrK05mMGQ3TWxpY1NiY2NOTWZPSkp6WFJabERmMHc1R0NsQXFNWkJZRHpaM3FtSXFRc2tNbGU0TzkwVmRpcmR4Q2c9PQo=",
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/mac-v1.0.11-preview.1/DaFeiYu_1.0.11_macOS_Universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczJTUWplQUc0TVB3ZHViZFVHRVA0d2U4d2xra2dWVlpXVFN3dnlBN1FWZkVBbXhpK1ltOFJvQTZMcnFVdUpNY1c0aFVmUEwzRU5vQ3drT1F5VitDZlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4MTYxCWZpbGU6RGFGZWlZdV8xLjAuMTFfbWFjT1NfVW5pdmVyc2FsLmFwcC50YXIuZ3oKU094cVFHVXVwbFdaKzhRTlpHdzZrK05mMGQ3TWxpY1NiY2NOTWZPSkp6WFJabERmMHc1R0NsQXFNWkJZRHpaM3FtSXFRc2tNbGU0TzkwVmRpcmR4Q2c9PQo=",
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/mac-v1.0.11-preview.1/DaFeiYu_1.0.11_macOS_Universal.app.tar.gz"
+    }
+  }
+}
