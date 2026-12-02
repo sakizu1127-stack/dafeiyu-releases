@@ -1,11 +1,11 @@
 {
-  "version": "1.0.9",
-  "notes": "大肥鱼 V1.0.9\n图片节点可选择 Seedream 5.5 或 5.0 Pro，视频节点可选择 Seedance 2.5 或 2.5 Flash。新版即梦画布账号通道支持文字、参考素材、生成报价确认及结果回填。已有 5.0 Pro 和标准 2.5 节点可在编辑器内切换账号通道。\n软件更新页打开时检查最新版，支持备用清单和 Windows 系统代理重试。已安装的旧版本可用完整安装包直接覆盖升级。",
-  "pub_date": "2026-12-01T10:08:34.299Z",
+  "version": "1.0.10",
+  "notes": "大肥鱼 V1.0.10\n本地图片节点按原图比例展示，收紧两侧留白。\n剧创分析进度窗可以关闭并转入后台。切回原项目可查看进度或采用结果。\nSkill 库支持新建、文件导入、规则预览、编辑和按项删除。\n资产筹备新增项目级资产样式提示词。单张、批量或再次生成资产前，先由该项目资产筹备步骤的文本模型结合所选 Skill、资产资料与样式制作本次生图提示词。\n移除 BytePlus ModelArk 海外设置和新任务提交入口。旧项目中使用过海外接口的资产或分镜需改选可用模型。",
+  "pub_date": "2026-12-02T03:32:50.427Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1Cc3hBSythVmpydlQrY0JrNXVmOTljWVA4SUhzRGtEdFI5aXRoQy9BOGNwMnF5YVRWVHZSZ3VvVVJoMUhKMlVyc3JWeThya3BIdUMzbGJ6cnhEZ0ZJZmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE5NjUwCWZpbGU65aSn6IKl6bG8XzEuMC45X3g2NC1zZXR1cC5leGUKeUhYMXZrMzF5Qzl4Y3Z2cGx2NnNtL3JGaStnK1lBOUFBZElVK3RuUmVMY2J5d09aQzRmTGlLWHViZXJ2a0xmaU5FeUpkME12RzJmUFlHUU5vaWRBQ3c9PQo=",
-      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.9/DaFeiYu_1.0.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1Ccytab1JnaURkSTlBZFJsRko5QzFnWnpSL1I5Vkp0OGZlb2wvZGVxaENlTXNPYldYbTlXOGhheDdXM1dWWGFkbmxtUFlKeGMxckoyNWZaK0FIK3JFMUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTgyMzA5CWZpbGU65aSn6IKl6bG8XzEuMC4xMF94NjQtc2V0dXAuZXhlCnVnTk13UFE5cDU5Y1QwNnY3V1d1TEhNQ0RSaFFQN0Z2Y3l5NHlVOG1ZN0FFRzdJalFUTVpPRUxmbVZrZ1NSQ3F5dW5yRW1vMmVVNVBCeTJyMnR3S0N3PT0K",
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.10/DaFeiYu_1.0.10_x64-setup.exe"
     }
   }
 }
