@@ -1,15 +1,15 @@
 {
-  "version": "1.0.11",
-  "notes": "大肥鱼首个 macOS 通用测试版。",
-  "pub_date": "2026-12-02T16:16:02.216943+00:00",
+  "version": "1.0.13",
+  "notes": "剧创导入支持选择文本模型分析正文分集，核对集数后保存，英文剧本清理重复的中文对白译文并保留拍摄说明。支持桌面拖入 TXT、DOCX，视觉风格可添加、修改和删除。阅读区与导入弹窗适配窗口高度。 新项目沿用本机风格列表，已删除的默认风格不会重新出现。 Mac 通用测试版，支持 Apple 芯片和 Intel。DMG 与应用已在 macOS 构建机验证。使用临时签名，尚未通过 Apple 公证。",
+  "pub_date": "2026-12-04T03:52:39.8171966Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczJTUWplQUc0TVB3ZHViZFVHRVA0d2U4d2xra2dWVlpXVFN3dnlBN1FWZkVBbXhpK1ltOFJvQTZMcnFVdUpNY1c0aFVmUEwzRU5vQ3drT1F5VitDZlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4MTYxCWZpbGU6RGFGZWlZdV8xLjAuMTFfbWFjT1NfVW5pdmVyc2FsLmFwcC50YXIuZ3oKU094cVFHVXVwbFdaKzhRTlpHdzZrK05mMGQ3TWxpY1NiY2NOTWZPSkp6WFJabERmMHc1R0NsQXFNWkJZRHpaM3FtSXFRc2tNbGU0TzkwVmRpcmR4Q2c9PQo=",
-      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/mac-v1.0.11-preview.1/DaFeiYu_1.0.11_macOS_Universal.app.tar.gz"
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/mac-v1.0.13-preview.1/DaFeiYu_1.0.13_macOS_Universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CcytCWG5BVGZjV0NHTTg3OUJMSTBKMWxjcDBhM2UwRWdpQXZGVks4ajEvQ0pxLzZndDMwOW5xNGIvcC9nVWVrL3pITWNCZ0N2TlZzN3ppTHRFbTlkd2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2MzU5CWZpbGU6RGFGZWlZdV8xLjAuMTNfbWFjT1NfVW5pdmVyc2FsLmFwcC50YXIuZ3oKSWtqWFZoN1BBNHB1SUtOL0VwV3k5WVZETHI4R1EycE5zU2llMDJaeVVxeVdCblJWQ2JNSXhWeUN1Wm53b2lyVDVGVWJTOWdydDRJUXc2MzhWSGF0QVE9PQo="
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczJTUWplQUc0TVB3ZHViZFVHRVA0d2U4d2xra2dWVlpXVFN3dnlBN1FWZkVBbXhpK1ltOFJvQTZMcnFVdUpNY1c0aFVmUEwzRU5vQ3drT1F5VitDZlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4MTYxCWZpbGU6RGFGZWlZdV8xLjAuMTFfbWFjT1NfVW5pdmVyc2FsLmFwcC50YXIuZ3oKU094cVFHVXVwbFdaKzhRTlpHdzZrK05mMGQ3TWxpY1NiY2NOTWZPSkp6WFJabERmMHc1R0NsQXFNWkJZRHpaM3FtSXFRc2tNbGU0TzkwVmRpcmR4Q2c9PQo=",
-      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/mac-v1.0.11-preview.1/DaFeiYu_1.0.11_macOS_Universal.app.tar.gz"
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/mac-v1.0.13-preview.1/DaFeiYu_1.0.13_macOS_Universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CcytCWG5BVGZjV0NHTTg3OUJMSTBKMWxjcDBhM2UwRWdpQXZGVks4ajEvQ0pxLzZndDMwOW5xNGIvcC9nVWVrL3pITWNCZ0N2TlZzN3ppTHRFbTlkd2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU2MzU5CWZpbGU6RGFGZWlZdV8xLjAuMTNfbWFjT1NfVW5pdmVyc2FsLmFwcC50YXIuZ3oKSWtqWFZoN1BBNHB1SUtOL0VwV3k5WVZETHI4R1EycE5zU2llMDJaeVVxeVdCblJWQ2JNSXhWeUN1Wm53b2lyVDVGVWJTOWdydDRJUXc2MzhWSGF0QVE9PQo="
     }
   }
 }
