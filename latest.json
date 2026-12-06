@@ -1,11 +1,11 @@
 {
-  "version": "1.0.13",
-  "notes": "剧创导入支持选择文本模型分析正文分集，核对集数后保存，英文剧本清理重复的中文对白译文并保留拍摄说明。支持桌面拖入 TXT、DOCX，视觉风格可添加、修改和删除。阅读区与导入弹窗适配窗口高度。 新项目沿用本机风格列表，已删除的默认风格不会重新出现。",
-  "pub_date": "2026-12-04T03:46:59.612Z",
+  "version": "1.0.14",
+  "notes": "剧创可按选定剧集提取资产、拆分分镜，资产详情可单独生成一张图片。接口、模型与推理档位沿用上次选择。",
+  "pub_date": "2026-12-06T12:23:10.631Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczZJazRrYVc4alQwZ1dTWFFTQU95ejN1cVByMHB6M1dnS2srU3M3aEh3NUlQRDBDV09EVS9OMUViQndZckwwZnA4UFQ0STFVNXNVWHVYNG1xREU2NWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzU1OTkyCWZpbGU65aSn6IKl6bG8XzEuMC4xM194NjQtc2V0dXAuZXhlCnRPSmNKYks5bmpQWnE2YXBVb2c1Z3ZuVm1GVzQzQ0pEL2lKRmg2bXJYWndNcFRBTWJ2RWdBVGhlT2V3QmJpQ0JtdE84dUtEZlFFb0JtWER6UHMva0JRPT0K",
-      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.13/DaFeiYu_1.0.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczhVNllQVmFZQVdEM2hlQ2VDTTdTK0lmMDRZdFFVOUFXRmFIZUNSUUgxb0YyZmh2alJqY1VPb0YzZWV1VnJ4dXN3RVM3RUpCcjBhVW40dEplT1RMaVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU5NzU1CWZpbGU65aSn6IKl6bG8XzEuMC4xNF94NjQtc2V0dXAuZXhlCmo3cnp0cW9wNFJEL3F0dXNScjE0NUJBM1M2RDdVZzQvK1N0QlV4S0Nrd3RzNW9GUEJuaGxtcjZSckdlM3E1WEtWYitmVFZ2Uzk2Q2JpNWlocTRUYkNBPT0K",
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.14/DaFeiYu_1.0.14_x64-setup.exe"
     }
   }
 }
