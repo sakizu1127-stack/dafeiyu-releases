@@ -1,11 +1,11 @@
 {
-  "version": "1.0.14",
-  "notes": "剧创可按选定剧集提取资产、拆分分镜，资产详情可单独生成一张图片。接口、模型与推理档位沿用上次选择。",
-  "pub_date": "2026-12-06T12:23:10.631Z",
+  "version": "1.0.15",
+  "notes": "智能体与剧创新增 Antigravity Google 账号文本模型。模型和推理档位从官方 CLI 读取。聊天侧栏可搜索会话并打开官方客户端，欢迎页快捷操作适配窗口大小。",
+  "pub_date": "2026-12-08T03:50:11.116Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczhVNllQVmFZQVdEM2hlQ2VDTTdTK0lmMDRZdFFVOUFXRmFIZUNSUUgxb0YyZmh2alJqY1VPb0YzZWV1VnJ4dXN3RVM3RUpCcjBhVW40dEplT1RMaVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTU5NzU1CWZpbGU65aSn6IKl6bG8XzEuMC4xNF94NjQtc2V0dXAuZXhlCmo3cnp0cW9wNFJEL3F0dXNScjE0NUJBM1M2RDdVZzQvK1N0QlV4S0Nrd3RzNW9GUEJuaGxtcjZSckdlM3E1WEtWYitmVFZ2Uzk2Q2JpNWlocTRUYkNBPT0K",
-      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.14/DaFeiYu_1.0.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1Ccyt3YTdXT3ZEOU9OaGRHSmZjSnhVOXNMTlNSN0JjMHFQQ2ZObSs4dStMTTFNc2xRVmJTYms2cm9oNjhXNWtFbjRLT0Z6V2JTMjZmbUJmTjJNU0Zha3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjkyOTQ2CWZpbGU65aSn6IKl6bG8XzEuMC4xNV94NjQtc2V0dXAuZXhlClNpamhiK0c3ZjhtMkJNVFFoczdxWWw2ZWQ0M3dESzk0c2d5eFRodDNyVVo4dm1kaEZXaUFYY04rSjVZNytKdWpWMGVJMzhCaG82QmYvTzJPOEROb0RnPT0K",
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.15/DaFeiYu_1.0.15_x64-setup.exe"
     }
   }
 }
