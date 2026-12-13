@@ -1,11 +1,11 @@
 {
-  "version": "1.0.16",
-  "notes": "大肥鱼 V1.0.16\n\n1. Nano Banana 3：新增 Google 账号生图通道，支持画布单张生成、参考图、剧创资产及 Antigravity 智能体生图。清晰度自动，服务端决定实际模型和分辨率，最多 3 张参考图。使用 Google 账号内额度。\n2. 即梦画布：点击生成后后台按实时积分报价直接提交，取消多余的积分确认弹窗；保留积分上限和原任务查询。",
-  "pub_date": "2026-12-09T17:22:23.673Z",
+  "version": "1.0.17",
+  "notes": "大肥鱼 V1.0.17 · Windows\n\n1. 在「桌面设置 → 账号与模型」统一管理 GPT、即梦、Antigravity、Claude 和 DeepSeek，智能体默认选项和自定义模型服务也在同一窗口。\n2. GPT 文字任务仅使用 GPT 6.3 Astra。旧选择自动更新，未获权限时提示检查账号。剧创保留可用的推理档位，生图和其他厂商不变。\n3. 新增额度看板。GPT 和 Antigravity 分开显示剩余比例与平台返回的重置时间。即梦显示积分，DeepSeek 支持查询已保存密钥的余额。独立 Claude 账号请在官方客户端查看用量。\n4. 内置 Codex 组件升级至 0.177.4。Antigravity 使用本机官方 CLI，无需安装第三方插件。",
+  "pub_date": "2026-12-13T12:05:53.344Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1Cc3dUOE1aTXhtZk5GR0VYemlUTEViRDJxN29iWEplbnRDWDlqdnV2ZHBwVjB1U1JRclFsZTYxeXM5N1QwcVl4MXV3aU5Xd3ppZnlIYkFaS2lsM3RQR3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODM2OTA2CWZpbGU65aSn6IKl6bG8XzEuMC4xNl94NjQtc2V0dXAuZXhlCnEwdi83SnJDZWJwVEticXlaYVdLQW1TVW9aMWEwQzIwWGFlYXdmN0JqZTdGbWcrTWtCNnBtSUV6T0R5K2ZIS3RmcldnLzk1ekcvbGJ0Vlh6TVplOENnPT0K",
-      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.16/DaFeiYu_1.0.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1Cc3k2UDVWWUhLdTVmZ2d0NGpINHpOMkFxNlYzbVQrc3lnZ3BmUGdrM3ljVCtJZ3lMM0RxZkNJcFFUSys4TjNEOVJZY2REY3NKUHRXTnFqL3Y3VHhnUXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYzNTI4CWZpbGU65aSn6IKl6bG8XzEuMC4xN194NjQtc2V0dXAuZXhlClJQa1RGLysvMVZPaUxTNVh1NTIvMG9TUG5zQVZqZlByOEpTQ3oxbzFkclA3Qyt0NS9oN2w2R0VITnZ1b2x4TTd0U0RMYkxIL05IVDRCQU8vOTlXQ0FnPT0K",
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.17/DaFeiYu_1.0.17_x64-setup.exe"
     }
   }
 }
