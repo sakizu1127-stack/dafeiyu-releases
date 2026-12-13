@@ -1,11 +1,11 @@
 {
-  "version": "1.0.17",
-  "notes": "大肥鱼 V1.0.17 · Windows\n\n1. 在「桌面设置 → 账号与模型」统一管理 GPT、即梦、Antigravity、Claude 和 DeepSeek，智能体默认选项和自定义模型服务也在同一窗口。\n2. GPT 文字任务仅使用 GPT 6.3 Astra。旧选择自动更新，未获权限时提示检查账号。剧创保留可用的推理档位，生图和其他厂商不变。\n3. 新增额度看板。GPT 和 Antigravity 分开显示剩余比例与平台返回的重置时间。即梦显示积分，DeepSeek 支持查询已保存密钥的余额。独立 Claude 账号请在官方客户端查看用量。\n4. 内置 Codex 组件升级至 0.177.4。Antigravity 使用本机官方 CLI，无需安装第三方插件。",
-  "pub_date": "2026-12-13T12:05:53.344Z",
+  "version": "1.0.18",
+  "notes": "大肥鱼 V1.0.18 · Windows x64\n\n1. 大肥鱼内的「剧创」升级为「自动化」，沿用原有项目目录。拖入 TXT 或 DOCX 剧本，经模型分析分集，按导入的精鹰流水线规则提取人物、场景、道具。可修改资产、提示词和分段，选择全剧、单集或单张处理。\n2. 支持导入精鹰流水线 v1.4.1 分发 ZIP 和替换对应 Skill。规则由使用者在本机提供，安装包不含第三方规则文件。首次使用请在「自动化 → 新建项目」导入。\n3. 即梦资产生图集中展示本批积分上限，确认后按预算执行。账号、空间、报价或素材变化时可能暂停。模型分析使用所选服务的额度。\n4. 可选飞书同步，首次需要配置并授权。项目专用表同步人物、场景、道具及已选图，补同步以本地资产为准。支持查看步骤、定位本地文件和打开关联的即梦画布。\n5. 连接即梦后停在「即梦待生成」，可查看草稿与视频报价，不会自动提交视频。请在即梦网页核对后自行生成。\n\n更新前建议备份重要项目。安装包仅用于 Windows x64，在线更新使用大肥鱼更新签名，未附 Windows 发行者证书。",
+  "pub_date": "2026-12-13T15:15:17.874Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1Cc3k2UDVWWUhLdTVmZ2d0NGpINHpOMkFxNlYzbVQrc3lnZ3BmUGdrM3ljVCtJZ3lMM0RxZkNJcFFUSys4TjNEOVJZY2REY3NKUHRXTnFqL3Y3VHhnUXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTYzNTI4CWZpbGU65aSn6IKl6bG8XzEuMC4xN194NjQtc2V0dXAuZXhlClJQa1RGLysvMVZPaUxTNVh1NTIvMG9TUG5zQVZqZlByOEpTQ3oxbzFkclA3Qyt0NS9oN2w2R0VITnZ1b2x4TTd0U0RMYkxIL05IVDRCQU8vOTlXQ0FnPT0K",
-      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.17/DaFeiYu_1.0.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTdmJIZUtJeW1CczFyK2xYb0RVekdpa3hvN2hTRnRzVVZ3NStGajhHZVhhemx6TDJRTDRIeFA3SXFlZnArSW04Z1pOMkE0TXdTNVlGcGJ1UFFuSUU2U3ByMEVPOVNTZVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0ODg4CWZpbGU65aSn6IKl6bG8XzEuMC4xOF94NjQtc2V0dXAuZXhlCjcvUS8vKzZVOU5SSVVnVkZUU1JsY1dtQWhaYXp6Ni92OTZ5OEV3emJ2eXErbmFuTzBodjNBY2RkYUIwNk9qNGpaWkNPSGtJMktqdnl6Q253dDdkYUFRPT0K",
+      "url": "https://github.com/sakizu1127-stack/dafeiyu-releases/releases/download/v1.0.18/DaFeiYu_1.0.18_x64-setup.exe"
     }
   }
 }
